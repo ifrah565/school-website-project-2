@@ -1,0 +1,4 @@
+import React from 'react'
+export default function Vision(){ return (
+  <section id="vision" className="space-y-4"><h3 className="text-xl font-semibold">Our Vision</h3><p className="text-gray-600">At Sunrise School we envision a learning environment where every child is empowered to explore, create, and grow.</p><div className="grid grid-cols-1 md:grid-cols-3 gap-4"><div className="p-4 border rounded"><h4 className="font-semibold">Holistic Education</h4><p className="text-sm text-gray-500">Balanced academic, physical and creative growth.</p></div><div className="p-4 border rounded"><h4 className="font-semibold">Inclusive Community</h4><p className="text-sm text-gray-500">Respect, support and opportunities for every student.</p></div><div className="p-4 border rounded"><h4 className="font-semibold">Future Ready</h4><p className="text-sm text-gray-500">Skills for the 21st century through hands-on learning.</p></div></div></section>
+)}
