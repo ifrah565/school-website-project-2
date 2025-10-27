@@ -51,3 +51,4 @@ npm run dev
 ```
 
 Open http://localhost:5173 and the API will be at http://localhost:5000/api
+"# school-website-project-2" 
